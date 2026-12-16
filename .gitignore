@@ -1,0 +1,16 @@
+isaacgym*
+.ipynb_checkpoints/
+.vscode/
+*img
+
+# Python build and runtime artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Local experiment state
+wandb/
+logs/
+.env
